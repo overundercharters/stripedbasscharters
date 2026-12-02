@@ -1,0 +1,14 @@
+# Old WordPress pages -> new pages (keep any ranking/links they had)
+/fishing-trips/   /trips/fall-striped-bass-trip/   301
+/fishing-trips    /trips/fall-striped-bass-trip/   301
+/charter-fleet/   /#fleet   301
+/charter-fleet    /#fleet   301
+/about-us/        /         301
+/about-us         /         301
+/contact/         /#book    301
+/contact          /#book    301
+/fishing-rates/   https://overundercharters.com/fishing-charters/daily-rates/  301
+/fishing-rates    https://overundercharters.com/fishing-charters/daily-rates/  301
+/wp-admin/*       /         301
+/wp-content/*     /         301
+/feed/*           /         301

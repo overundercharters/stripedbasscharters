@@ -1,0 +1,4 @@
+# name|source URL (the workflow tries the full-size original first, then this file)
+over-under|https://overundercharters.com/wp-content/uploads/2025/06/Over-Under-2025-768x1024.jpg
+striper-kid|https://stripedbasscharters.com/wp-content/uploads/sites/29/2023/07/strip_jus.jpg
+family-low-profile|https://stripedbasscharters.com/wp-content/uploads/sites/29/2023/07/2485.jpg

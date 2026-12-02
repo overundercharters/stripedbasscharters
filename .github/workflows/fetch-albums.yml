@@ -1,0 +1,20 @@
+name: Fetch photo albums
+on:
+  push:
+    paths: ["img/albums.txt", "tools/fetch_albums.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/fetch_albums.py
+      - name: Commit photos
+        run: |
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add img/incoming
+          git diff --cached --quiet || git commit -m "Add album photos for review"
+          git push

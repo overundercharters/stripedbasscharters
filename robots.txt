@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stripedbasscharters.com/sitemap.xml

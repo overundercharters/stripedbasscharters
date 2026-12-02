@@ -1,0 +1,1 @@
+# album-name|public share link or direct image URL (photos land in img/incoming/ for review)
