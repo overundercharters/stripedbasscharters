@@ -7,7 +7,7 @@ House rules: never show prices (link to the rates page), never name a captain.
 DOMAIN = "stripedbasscharters.com"
 SITE = "https://" + DOMAIN
 SITE_NAME = "Striped Bass Charters"
-LOGO_HTML = 'STRIPED <span>BASS</span> CHARTERS'
+LOGO_HTML = '<img src="/img/ou-mark.svg" alt="Over Under Charters" width="44" height="44">STRIPED <span>BASS</span> CHARTERS'
 NAV = [("/#run", "The fall run"), ("/#trip", "The trip"), ("/#fleet", "The boats"), ("/#bring", "What to bring"), ("/#faq", "FAQ"), ("/#book", "Book")]
 SMS_BODY = "Hi%2C%20I%27m%20interested%20in%20a%20striped%20bass%20trip.%20Dates%3A%20%20Group%20size%3A%20"
 OTHERS_HEADING = "More ways to fish with us"

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Over Under Charters">
+<circle cx="50" cy="27" r="17" fill="none" stroke="#d64028" stroke-width="5.5"/>
+<path d="M22 52c4.5-5 9-5 13.5 0s9 5 13.5 0 9-5 13.5 0 9 5 13.5 0" fill="none" stroke="#4f86d0" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M37 60v20c0 9 5.5 13.5 13 13.5S63 89 63 80V60" fill="none" stroke="#5c6066" stroke-width="6" stroke-linecap="round"/>
+<path d="M63 58l-9 15 9-4z" fill="#5c6066"/>
+</svg>

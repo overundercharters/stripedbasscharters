@@ -45,7 +45,7 @@ def head(title, desc, path, image="/img/share.jpg", noindex=False):
 <title>{title}</title>
 <meta name="description" content="{desc}">
 {robots}<link rel="canonical" href="{SITE}{path}">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%A3%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="/img/ou-mark.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE}{path}">
 <meta property="og:site_name" content="{C.SITE_NAME}">
@@ -85,7 +85,7 @@ def foot(schemas=(), page="page", kind=None):
 </nav>
 
 <footer><div class="wrap">
-  <span>&copy; <span id="yr">{date.today().year}</span> Over Under Charters &middot; {C.SITE_NAME} &middot; {ADDRESS}</span>
+  <span class="oubrand"><img src="/img/ou-mark.svg" alt="" width="28" height="28"><span>&copy; <span id="yr">{date.today().year}</span> Over Under Charters &middot; {C.SITE_NAME} &middot; {ADDRESS}</span></span>
   <span class="footlinks">{triplinks} &middot; <a href="/privacy/">Privacy</a></span>
   <span>{social}</span>
 </div></footer>
